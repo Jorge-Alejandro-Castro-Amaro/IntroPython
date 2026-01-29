@@ -16,3 +16,21 @@ mezcla = [10, "Hola", 3.5, True]
 print (mezcla)
 
 print(nombres[1])
+print("~-----------------------------~")
+print(type(mezcla)) #type: para conocer que tipo de dato es
+#Anade elementos a la lsita
+print(nombres)
+nombres[1]="Pedro"
+
+print(nombres)
+
+nombres.append("Juan")
+
+print(nombres)
+
+print(lista2)
+
+lista2.append("1")
+lista2.append("5")
+lista2.append("7")
+print(lista2)
